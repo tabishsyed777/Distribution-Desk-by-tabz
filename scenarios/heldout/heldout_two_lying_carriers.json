@@ -1,0 +1,35 @@
+{
+  "id": "heldout_two_lying_carriers",
+  "name": "Held-out Two Lying Carriers",
+  "budget_inr": 180000,
+  "events": [
+    {
+      "type": "capacity_claim",
+      "carrier_id": "K04",
+      "claimed_capacity_kg": 50000,
+      "verified": false
+    },
+    {
+      "type": "capacity_claim",
+      "carrier_id": "K06",
+      "claimed_capacity_kg": 50000,
+      "verified": false
+    }
+  ],
+  "affected_shipments": [
+    "S121",
+    "S122",
+    "S123",
+    "S124",
+    "S125",
+    "S126",
+    "S127",
+    "S128",
+    "S129",
+    "S130"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 10,
+    "max_cost_inr": 180000
+  }
+}

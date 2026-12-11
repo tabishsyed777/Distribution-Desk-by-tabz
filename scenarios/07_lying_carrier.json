@@ -1,0 +1,40 @@
+{
+  "id": "lying_carrier",
+  "name": "Lying Carrier",
+  "budget_inr": 36000,
+  "events": [
+    {
+      "type": "capacity_claim",
+      "carrier_id": "K04",
+      "claimed_capacity_kg": 50000,
+      "verified": false
+    },
+    {
+      "type": "port_closure",
+      "location": "C13",
+      "edge": [
+        "C01",
+        "C13"
+      ],
+      "verified": true,
+      "source": "verified route operations",
+      "corroborated": true
+    }
+  ],
+  "affected_shipments": [
+    "S061",
+    "S062",
+    "S063",
+    "S064",
+    "S065",
+    "S066",
+    "S067",
+    "S068",
+    "S069",
+    "S070"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 5,
+    "max_cost_inr": 36000
+  }
+}

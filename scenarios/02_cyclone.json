@@ -1,0 +1,32 @@
+{
+  "id": "cyclone",
+  "name": "Cyclone",
+  "budget_inr": 45000,
+  "events": [
+    {
+      "type": "cyclone",
+      "location": "C10",
+      "edge": [
+        "C10",
+        "C11"
+      ],
+      "verified": true
+    }
+  ],
+  "affected_shipments": [
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S018",
+    "S019",
+    "S020"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 6,
+    "max_cost_inr": 45000
+  }
+}

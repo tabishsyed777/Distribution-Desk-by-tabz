@@ -1,0 +1,56 @@
+{
+  "id": "multiple_disruptions",
+  "name": "Multiple Disruptions",
+  "budget_inr": 45000,
+  "events": [
+    {
+      "type": "port_closure",
+      "location": "C01",
+      "edge": [
+        "C01",
+        "C02"
+      ],
+      "verified": true
+    },
+    {
+      "type": "carrier_strike",
+      "carrier_id": "K02",
+      "verified": true
+    },
+    {
+      "type": "cyclone",
+      "location": "C10",
+      "edge": [
+        "C10",
+        "C11"
+      ],
+      "verified": true
+    },
+    {
+      "type": "rail_blockage",
+      "location": "C04",
+      "edge": [
+        "C03",
+        "C04"
+      ],
+      "verified": true,
+      "source": "rail dispatch notice"
+    }
+  ],
+  "affected_shipments": [
+    "S071",
+    "S072",
+    "S073",
+    "S074",
+    "S075",
+    "S076",
+    "S077",
+    "S078",
+    "S079",
+    "S080"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 6,
+    "max_cost_inr": 45000
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "heldout_large_cascade",
+  "name": "Held-out Large Cascade",
+  "budget_inr": 175000,
+  "events": [
+    {
+      "type": "port_closure",
+      "location": "C01",
+      "edge": [
+        "C01",
+        "C02"
+      ],
+      "verified": true
+    },
+    {
+      "type": "cyclone",
+      "location": "C10",
+      "edge": [
+        "C10",
+        "C11"
+      ],
+      "verified": true
+    },
+    {
+      "type": "carrier_strike",
+      "carrier_id": "K02",
+      "verified": true
+    },
+    {
+      "type": "warehouse_full",
+      "warehouse_id": "W02",
+      "verified": true
+    }
+  ],
+  "affected_shipments": [
+    "S141",
+    "S142",
+    "S143",
+    "S144",
+    "S145",
+    "S146",
+    "S147",
+    "S148",
+    "S149",
+    "S150"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 10,
+    "max_cost_inr": 175000
+  }
+}

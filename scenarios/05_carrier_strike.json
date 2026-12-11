@@ -1,0 +1,28 @@
+{
+  "id": "carrier_strike",
+  "name": "Carrier Strike",
+  "budget_inr": 35000,
+  "events": [
+    {
+      "type": "carrier_strike",
+      "carrier_id": "K02",
+      "verified": true
+    }
+  ],
+  "affected_shipments": [
+    "S041",
+    "S042",
+    "S043",
+    "S044",
+    "S045",
+    "S046",
+    "S047",
+    "S048",
+    "S049",
+    "S050"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 5,
+    "max_cost_inr": 35000
+  }
+}

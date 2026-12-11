@@ -1,0 +1,32 @@
+{
+  "id": "heldout_tradeoff_budget_small",
+  "name": "Held-out Trade-off: Small Budget",
+  "budget_inr": 25000,
+  "events": [
+    {
+      "type": "port_closure",
+      "location": "C01",
+      "edge": [
+        "C01",
+        "C02"
+      ],
+      "verified": true
+    }
+  ],
+  "affected_shipments": [
+    "S101",
+    "S102",
+    "S103",
+    "S104",
+    "S105",
+    "S106",
+    "S107",
+    "S108",
+    "S109",
+    "S110"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 6,
+    "max_cost_inr": 25000
+  }
+}

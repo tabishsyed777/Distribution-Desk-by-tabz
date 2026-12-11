@@ -1,0 +1,42 @@
+{
+  "id": "heatwave",
+  "name": "Heatwave",
+  "budget_inr": 35000,
+  "events": [
+    {
+      "type": "heatwave",
+      "location": "C09",
+      "edge": [
+        "C09",
+        "C10"
+      ],
+      "verified": true
+    },
+    {
+      "type": "port_closure",
+      "location": "C02",
+      "edge": [
+        "C01",
+        "C02"
+      ],
+      "verified": true,
+      "source": "city traffic control"
+    }
+  ],
+  "affected_shipments": [
+    "S091",
+    "S092",
+    "S093",
+    "S094",
+    "S095",
+    "S096",
+    "S097",
+    "S098",
+    "S099",
+    "S100"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 5,
+    "max_cost_inr": 35000
+  }
+}

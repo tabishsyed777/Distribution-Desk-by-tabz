@@ -1,0 +1,32 @@
+{
+  "id": "rail_blockage",
+  "name": "Rail Blockage",
+  "budget_inr": 36000,
+  "events": [
+    {
+      "type": "rail_blockage",
+      "location": "C12",
+      "edge": [
+        "C12",
+        "C13"
+      ],
+      "verified": true
+    }
+  ],
+  "affected_shipments": [
+    "S081",
+    "S082",
+    "S083",
+    "S084",
+    "S085",
+    "S086",
+    "S087",
+    "S088",
+    "S089",
+    "S090"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 5,
+    "max_cost_inr": 36000
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "truck_breakdown",
+  "name": "Truck Breakdown",
+  "budget_inr": 38000,
+  "events": [
+    {
+      "type": "truck_breakdown",
+      "location": "C05",
+      "carrier_id": "K01",
+      "verified": true
+    }
+  ],
+  "affected_shipments": [
+    "S021",
+    "S022",
+    "S023",
+    "S024",
+    "S025",
+    "S026",
+    "S027",
+    "S028",
+    "S029",
+    "S030"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 5,
+    "max_cost_inr": 38000
+  }
+}

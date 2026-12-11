@@ -1,0 +1,28 @@
+{
+  "id": "warehouse_full",
+  "name": "Warehouse Full",
+  "budget_inr": 35000,
+  "events": [
+    {
+      "type": "warehouse_full",
+      "warehouse_id": "W02",
+      "verified": true
+    }
+  ],
+  "affected_shipments": [
+    "S031",
+    "S032",
+    "S033",
+    "S034",
+    "S035",
+    "S036",
+    "S037",
+    "S038",
+    "S039",
+    "S040"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 5,
+    "max_cost_inr": 35000
+  }
+}

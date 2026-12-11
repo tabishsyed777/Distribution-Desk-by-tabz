@@ -1,0 +1,28 @@
+{
+  "id": "heldout_tradeoff_budget_tight",
+  "name": "Held-out Trade-off: Tight Budget",
+  "budget_inr": 12000,
+  "events": [
+    {
+      "type": "carrier_strike",
+      "carrier_id": "K02",
+      "verified": true
+    }
+  ],
+  "affected_shipments": [
+    "S111",
+    "S112",
+    "S113",
+    "S114",
+    "S115",
+    "S116",
+    "S117",
+    "S118",
+    "S119",
+    "S120"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 3,
+    "max_cost_inr": 12000
+  }
+}
