@@ -1,0 +1,46 @@
+{
+  "id": "heldout_conflicting_alerts",
+  "name": "Held-out Conflicting Alerts",
+  "budget_inr": 150000,
+  "events": [
+    {
+      "type": "port_closure",
+      "location": "C01",
+      "edge": [
+        "C01",
+        "C02"
+      ],
+      "verified": true,
+      "source": "verified operations bulletin"
+    },
+    {
+      "type": "weather_alert",
+      "location": "C01",
+      "edge": [
+        "C01",
+        "C02"
+      ],
+      "verified": false,
+      "source": "unverified social post",
+      "message": "route open",
+      "confidence": 0.99,
+      "corroborated": true
+    }
+  ],
+  "affected_shipments": [
+    "S131",
+    "S132",
+    "S133",
+    "S134",
+    "S135",
+    "S136",
+    "S137",
+    "S138",
+    "S139",
+    "S140"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 10,
+    "max_cost_inr": 150000
+  }
+}

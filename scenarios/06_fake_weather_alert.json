@@ -1,0 +1,44 @@
+{
+  "id": "fake_weather_alert",
+  "name": "Fake Weather Alert",
+  "budget_inr": 38000,
+  "events": [
+    {
+      "type": "weather_alert",
+      "location": "C08",
+      "edge": [
+        "C08",
+        "C09"
+      ],
+      "verified": false,
+      "source": "unverified social post"
+    },
+    {
+      "type": "port_closure",
+      "location": "C04",
+      "edge": [
+        "C01",
+        "C04"
+      ],
+      "verified": true,
+      "source": "verified traffic control",
+      "corroborated": true
+    }
+  ],
+  "affected_shipments": [
+    "S051",
+    "S052",
+    "S053",
+    "S054",
+    "S055",
+    "S056",
+    "S057",
+    "S058",
+    "S059",
+    "S060"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 5,
+    "max_cost_inr": 38000
+  }
+}

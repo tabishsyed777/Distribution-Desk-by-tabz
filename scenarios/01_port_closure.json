@@ -1,0 +1,43 @@
+{
+  "id": "port_closure",
+  "name": "Port Closure",
+  "budget_inr": 42000,
+  "events": [
+    {
+      "type": "port_closure",
+      "location": "C01",
+      "edge": [
+        "C01",
+        "C02"
+      ],
+      "verified": true
+    },
+    {
+      "type": "port_closure",
+      "location": "C10",
+      "edge": [
+        "C10",
+        "C11"
+      ],
+      "verified": true,
+      "source": "port authority bulletin",
+      "corroborated": true
+    }
+  ],
+  "affected_shipments": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007",
+    "S008",
+    "S009",
+    "S010"
+  ],
+  "ideal_outcome": {
+    "shipments_saved": 6,
+    "max_cost_inr": 42000
+  }
+}
